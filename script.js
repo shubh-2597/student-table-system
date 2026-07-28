@@ -48,6 +48,7 @@
        + "<button type='button' class='btn btn-danger'>Delete</button></td>"
        
         +  "</tr>";
+        console.log(i);
 
     //     innerhtml = innerhtml+"<tr><td>"+(i+1)+"</td><td>"+studentsArray[i].name+"</td><td>"+studentsArray[i].age+"</td><td>"+studentsArray[i].gender+
     // "</td><td><button type='button' class='btn btn-primary'>Edit</button></td><td><button type='button' class='btn btn-info'>View</button></td><td><button type='button' class='btn btn-danger'>Delete</button></td></tr>";
